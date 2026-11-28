@@ -22,9 +22,8 @@ name: svcdesk-release
 x-svcdesk: &svcdesk
   environment:
     KB_INDEX_URL: http://kb-index:8080
-    # yours: your Lab 3 ladder, which must contain your baseline's latency threshold (R-05). This one is the
-    # student SLO threshold of 0.46 seconds.
-    SVCDESK_BUCKETS: "0.005,0.01,0.025,0.05,0.075,0.1,0.15,0.2,0.25,0.3,0.4,0.46,0.5,0.75,1,2.5,5"
+    # Exact finite bucket boundaries from the accepted Lab 3 service, including the 0.46 s SLO threshold.
+    SVCDESK_BUCKETS: "0.001,0.0025,0.005,0.01,0.02,0.04,0.06,0.08,0.1,0.2,0.25,0.28,0.3,0.32,0.34,0.36,0.38,0.4,0.42,0.44,0.46,0.5,0.75,1,2,3"
   depends_on:
     kb-index:
       condition: service_started

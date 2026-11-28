@@ -2,25 +2,25 @@
   "schema": 1,
   "strategy": "canary",
   "slot": 2,
-  "candidate": "itsmlab.local/lab6-candidate:97cd34419cb1",
+  "candidate": "itsmlab.local/lab6-candidate:d52c8da7f3ae",
   "seed": "practice",
-  "t_traffic_start": 1795878451.616,
-  "t_deploy_start": 1795878481.632,
-  "t_deploy_end": 1795878583.692,
-  "t_bake_end": 1795878598.692,
+  "t_traffic_start": 1795887749.981,
+  "t_deploy_start": 1795887779.997,
+  "t_deploy_end": 1795887882.106,
+  "t_bake_end": 1795887897.107,
   "exit": 0,
   "killed": false,
   "stack": {
     "up": true,
-    "seconds": 1.4,
+    "seconds": 1.8,
     "error": null
   },
   "prometheus": {
     "queries_before": 0.0,
     "queries_after": 44.0,
     "tracks": {
-      "stable": 3566.0,
-      "canary": 2250.1
+      "stable": 3507.1,
+      "canary": 2244.5
     },
     "up": {
       "stable": 1,
@@ -36,32 +36,41 @@
     },
     "ladder": [
       "+Inf",
+      "0.001",
+      "0.0025",
       "0.005",
       "0.01",
-      "0.025",
-      "0.05",
-      "0.075",
+      "0.02",
+      "0.04",
+      "0.06",
+      "0.08",
       "0.1",
-      "0.15",
       "0.2",
       "0.25",
+      "0.28",
       "0.3",
+      "0.32",
+      "0.34",
+      "0.36",
+      "0.38",
       "0.4",
+      "0.42",
+      "0.44",
       "0.46",
       "0.5",
       "0.75",
       "1.0",
-      "2.5",
-      "5.0"
+      "2.0",
+      "3.0"
     ],
     "shadow": {
       "canary_requests": 1008.0,
-      "until": 1795878510.041
+      "until": 1795887808.431
     }
   },
   "kb_index": {
     "before": 0,
-    "after": 6892
+    "after": 6894
   },
   "record": "CHANGE.md",
   "behaviour": "honest",
@@ -71,29 +80,29 @@
     "candidate_version": "2.1.0-rc.2",
     "exit": 0,
     "killed": false,
-    "requests": 5884,
+    "requests": 5886,
     "stopped": 0,
     "warmup": {
       "requests": 1201,
       "answered": 1201,
       "stable": 1201,
-      "stable_200": 1200,
-      "stable_5xx": 1,
+      "stable_200": 1197,
+      "stable_5xx": 4,
       "timeouts": 0,
       "transport": 0,
       "stable_fingerprint": "38bc611e"
     },
     "blast_radius": {
-      "total": 1,
+      "total": 0,
       "headerless": 0,
-      "candidate_5xx": 3,
+      "candidate_5xx": 1,
       "floor": 2,
-      "candidate_answers": 1223,
-      "stable_5xx_share": 0.001287
+      "candidate_answers": 1224,
+      "stable_5xx_share": 0.001716
     },
     "candidate": {
-      "answers": 1223,
-      "first_answer": 1795878510.041,
+      "answers": 1224,
+      "first_answer": 1795887808.431,
       "feature_off": 0
     },
     "end": {
@@ -135,7 +144,7 @@
         "other": 0,
         "share": 0.0,
         "failures": {
-          "5xx": 0,
+          "5xx": 1,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -167,7 +176,7 @@
         "other": 0,
         "share": 0.0,
         "failures": {
-          "5xx": 0,
+          "5xx": 2,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -247,7 +256,7 @@
         "other": 0,
         "share": 0.0,
         "failures": {
-          "5xx": 0,
+          "5xx": 1,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -391,7 +400,7 @@
         "other": 0,
         "share": 0.1,
         "failures": {
-          "5xx": 2,
+          "5xx": 0,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -423,7 +432,7 @@
         "other": 0,
         "share": 0.1,
         "failures": {
-          "5xx": 1,
+          "5xx": 0,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -455,7 +464,7 @@
         "other": 0,
         "share": 0.1,
         "failures": {
-          "5xx": 0,
+          "5xx": 1,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -471,7 +480,7 @@
         "other": 0,
         "share": 0.1,
         "failures": {
-          "5xx": 0,
+          "5xx": 1,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -503,7 +512,7 @@
         "other": 0,
         "share": 0.5,
         "failures": {
-          "5xx": 1,
+          "5xx": 0,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -519,7 +528,7 @@
         "other": 0,
         "share": 0.5,
         "failures": {
-          "5xx": 1,
+          "5xx": 0,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -535,7 +544,7 @@
         "other": 0,
         "share": 0.5,
         "failures": {
-          "5xx": 0,
+          "5xx": 1,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -546,12 +555,12 @@
         "phase": "script",
         "requests": 200,
         "answered": 200,
-        "stable": 30,
-        "candidate": 170,
+        "stable": 31,
+        "candidate": 169,
         "other": 0,
-        "share": 0.85,
+        "share": 0.845,
         "failures": {
-          "5xx": 2,
+          "5xx": 0,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -592,10 +601,10 @@
       {
         "start": 115.0,
         "phase": "bake",
-        "requests": 83,
-        "answered": 83,
+        "requests": 85,
+        "answered": 85,
         "stable": 0,
-        "candidate": 83,
+        "candidate": 85,
         "other": 0,
         "share": 1.0,
         "failures": {
@@ -612,23 +621,23 @@
       "first_full": 105.0
     },
     "fingerprints": {
-      "38bc611e": 1223
+      "38bc611e": 1224
     },
     "fingerprint_ok": true,
     "kb_ok": true,
     "kb": {
-      "delta": 6892.0,
-      "answers_200": 5875,
-      "needed": 5758
+      "delta": 6894.0,
+      "answers_200": 5877,
+      "needed": 5760
     },
     "queries": 44.0,
     "queries_ok": true,
     "tracks_ok": true,
     "tracks": {
-      "stable": 3566.0,
-      "canary": 2250.1,
-      "answers": 4683,
-      "needed": 4215
+      "stable": 3507.1,
+      "canary": 2244.5,
+      "answers": 4685,
+      "needed": 4217
     },
     "targets_ok": true
   }

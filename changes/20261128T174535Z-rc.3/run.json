@@ -2,12 +2,12 @@
   "schema": 1,
   "strategy": "canary",
   "slot": 3,
-  "candidate": "itsmlab.local/lab6-candidate:059273a3d7f3",
+  "candidate": "itsmlab.local/lab6-candidate:79e503cbb58a",
   "seed": "practice",
-  "t_traffic_start": 1795878607.632,
-  "t_deploy_start": 1795878637.646,
-  "t_deploy_end": 1795878658.79,
-  "t_bake_end": 1795878673.79,
+  "t_traffic_start": 1795887905.557,
+  "t_deploy_start": 1795887935.572,
+  "t_deploy_end": 1795887956.714,
+  "t_bake_end": 1795887971.714,
   "exit": 3,
   "killed": false,
   "stack": {
@@ -19,8 +19,8 @@
     "queries_before": 0.0,
     "queries_after": 4.0,
     "tracks": {
-      "stable": 1635.2,
-      "canary": 881.7
+      "stable": 1514.7,
+      "canary": 807.2
     },
     "up": {
       "stable": 1,
@@ -31,32 +31,41 @@
       "canary": 1
     },
     "interval": {
-      "stable": "5s",
-      "canary": "5s"
+      "canary": "5s",
+      "stable": "5s"
     },
     "ladder": [
       "+Inf",
+      "0.001",
+      "0.0025",
       "0.005",
       "0.01",
-      "0.025",
-      "0.05",
-      "0.075",
+      "0.02",
+      "0.04",
+      "0.06",
+      "0.08",
       "0.1",
-      "0.15",
       "0.2",
       "0.25",
+      "0.28",
       "0.3",
+      "0.32",
+      "0.34",
+      "0.36",
+      "0.38",
       "0.4",
+      "0.42",
+      "0.44",
       "0.46",
       "0.5",
       "0.75",
       "1.0",
-      "2.5",
-      "5.0"
+      "2.0",
+      "3.0"
     ],
     "shadow": {
       "canary_requests": 805.0,
-      "until": 1795878673.79
+      "until": 1795887971.714
     }
   },
   "kb_index": {
@@ -77,8 +86,8 @@
       "requests": 1201,
       "answered": 1201,
       "stable": 1201,
-      "stable_200": 1200,
-      "stable_5xx": 1,
+      "stable_200": 1201,
+      "stable_5xx": 0,
       "timeouts": 0,
       "transport": 0,
       "stable_fingerprint": "38bc611e"
@@ -89,7 +98,7 @@
       "candidate_5xx": 0,
       "floor": 0,
       "candidate_answers": 0,
-      "stable_5xx_share": 0.001511
+      "stable_5xx_share": 0.000378
     },
     "candidate": {
       "answers": 0,
@@ -167,7 +176,7 @@
         "other": 0,
         "share": 0.0,
         "failures": {
-          "5xx": 1,
+          "5xx": 0,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -231,7 +240,7 @@
         "other": 0,
         "share": 0.0,
         "failures": {
-          "5xx": 2,
+          "5xx": 0,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -311,7 +320,7 @@
         "other": 0,
         "share": 0.0,
         "failures": {
-          "5xx": 1,
+          "5xx": 0,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -343,7 +352,7 @@
         "other": 0,
         "share": 0.0,
         "failures": {
-          "5xx": 0,
+          "5xx": 1,
           "timeout": 0,
           "transport": 0,
           "headerless": 0
@@ -360,15 +369,15 @@
     "kb_ok": true,
     "kb": {
       "delta": 3452.0,
-      "answers_200": 2643,
-      "needed": 2591
+      "answers_200": 2646,
+      "needed": 2594
     },
     "queries": 4.0,
     "queries_ok": true,
     "tracks_ok": true,
     "tracks": {
-      "stable": 1635.2,
-      "canary": 881.7,
+      "stable": 1514.7,
+      "canary": 807.2,
       "answers": 1446,
       "needed": 1302
     },
