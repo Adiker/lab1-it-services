@@ -1,0 +1,18 @@
+15:06:46 candidate itsmlab.local/lab6-candidate:bfd48cf469cc, stable ghcr.io/swasik/svcdesk-v2-seeded:2.0.0, strategy canary
+15:06:46 config: SLO window 30d; availability 0.99 (max burn 10); latency 0.99 under 0.46s (max burn 10); min_requests 150; interval 5s; timeout 170s; steps 10 50 % for 55 20 s
+15:06:46 Prometheus http://prometheus:9090; Caddy admin http://edge:2019
+ Container itsmlab6-636b3560-svcdesk-canary-1 Recreate 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Recreated 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Starting 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Started 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Waiting 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Healthy 
+15:06:47 svcdesk-canary runs itsmlab.local/lab6-candidate:bfd48cf469cc
+15:06:47 action [closed-loop] start candidate in canary with zero user traffic
+15:06:47 weights now 0 0 100
+15:06:47 action [closed-loop] route stable traffic through shadow mirror
+15:07:07 action [read-only] read Prometheus step count 3.4, recent 0, errors 0, fast 0 at 1795878425
+15:07:07 weights now 100 0 0
+15:07:07 action [closed-loop] restore 100 percent stable routing: canary completed too few searches: 0 versus expected 600 in 15 seconds
+15:07:07 record: /tmp/itsmlab6-vpuogaty/run-1-rc.1/record/CHANGE.md
+15:07:07 outcome: rolled-back - canary completed too few searches: 0 versus expected 600 in 15 seconds (21 s)

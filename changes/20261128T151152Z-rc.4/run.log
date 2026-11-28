@@ -1,0 +1,19 @@
+15:11:52 candidate itsmlab.local/lab6-candidate:a589f123bf94, stable ghcr.io/swasik/svcdesk-v2-seeded:2.0.0, strategy canary
+15:11:52 config: SLO window 30d; availability 0.99 (max burn 10); latency 0.99 under 0.46s (max burn 10); min_requests 150; interval 5s; timeout 170s; steps 10 50 % for 55 20 s
+15:11:52 Prometheus http://prometheus:9090; Caddy admin http://edge:2019
+ Container itsmlab6-636b3560-svcdesk-canary-1 Recreate 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Recreated 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Starting 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Started 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Waiting 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Healthy 
+15:11:53 svcdesk-canary runs itsmlab.local/lab6-candidate:a589f123bf94
+15:11:53 action [closed-loop] start candidate in canary with zero user traffic
+15:11:53 weights now 0 0 100
+15:11:53 action [closed-loop] route stable traffic through shadow mirror
+15:12:13 action [read-only] read Prometheus step count 680.1702, recent 601.5, errors 249, fast 601.5 at 1795878731
+15:12:13 step=100 age=20 count=680.1702 recent=601.5 errors=249 slow=0
+15:12:13 weights now 100 0 0
+15:12:13 action [closed-loop] restore 100 percent stable routing: availability burn exceeded: 249 errors among 601.5 searches
+15:12:13 record: /tmp/itsmlab6-vpuogaty/run-4-rc.4/record/CHANGE.md
+15:12:13 outcome: rolled-back - availability burn exceeded: 249 errors among 601.5 searches (21 s)

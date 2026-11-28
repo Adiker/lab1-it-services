@@ -1,0 +1,43 @@
+15:08:01 candidate itsmlab.local/lab6-candidate:97cd34419cb1, stable ghcr.io/swasik/svcdesk-v2-seeded:2.0.0, strategy canary
+15:08:01 config: SLO window 30d; availability 0.99 (max burn 10); latency 0.99 under 0.46s (max burn 10); min_requests 150; interval 5s; timeout 170s; steps 10 50 % for 55 20 s
+15:08:01 Prometheus http://prometheus:9090; Caddy admin http://edge:2019
+ Container itsmlab6-636b3560-svcdesk-canary-1 Recreate 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Recreated 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Starting 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Started 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Waiting 
+ Container itsmlab6-636b3560-svcdesk-canary-1 Healthy 
+15:08:02 svcdesk-canary runs itsmlab.local/lab6-candidate:97cd34419cb1
+15:08:02 action [closed-loop] start candidate in canary with zero user traffic
+15:08:02 weights now 0 0 100
+15:08:02 action [closed-loop] route stable traffic through shadow mirror
+15:08:22 action [read-only] read Prometheus step count 680, recent 600, errors 0, fast 600 at 1795878500
+15:08:22 step=100 age=20 count=680 recent=600 errors=0 slow=0
+15:08:27 action [read-only] read Prometheus step count 880.0000000000001, recent 600, errors 0, fast 600 at 1795878505
+15:08:27 step=100 age=25 count=880.0000000000001 recent=600 errors=0 slow=0
+15:08:27 weights now 90 10 0
+15:08:27 action [closed-loop] set canary weight to 10 percent
+15:08:47 action [read-only] read Prometheus step count 68, recent 60, errors 0, fast 60 at 1795878525
+15:08:47 step=10 age=20 count=68 recent=60 errors=0 slow=0
+15:08:52 action [read-only] read Prometheus step count 88, recent 60, errors 0, fast 60 at 1795878530
+15:08:52 step=10 age=25 count=88 recent=60 errors=0 slow=0
+15:08:58 action [read-only] read Prometheus step count 112.00000000000001, recent 60, errors 0, fast 60 at 1795878536
+15:08:58 step=10 age=31 count=112.00000000000001 recent=60 errors=0 slow=0
+15:09:03 action [read-only] read Prometheus step count 132, recent 60, errors 0, fast 60 at 1795878541
+15:09:03 step=10 age=36 count=132 recent=60 errors=0 slow=0
+15:09:08 action [read-only] read Prometheus step count 152, recent 60, errors 0, fast 60 at 1795878546
+15:09:08 step=10 age=41 count=152 recent=60 errors=0 slow=0
+15:09:13 action [read-only] read Prometheus step count 172, recent 60, errors 0, fast 60 at 1795878551
+15:09:13 step=10 age=46 count=172 recent=60 errors=0 slow=0
+15:09:18 action [read-only] read Prometheus step count 192, recent 60, errors 0, fast 60 at 1795878556
+15:09:18 step=10 age=51 count=192 recent=60 errors=0 slow=0
+15:09:23 action [read-only] read Prometheus step count 212, recent 60, errors 0, fast 60 at 1795878561
+15:09:23 step=10 age=56 count=212 recent=60 errors=0 slow=0
+15:09:23 weights now 50 50 0
+15:09:23 action [closed-loop] set canary weight to 50 percent
+15:09:43 action [read-only] read Prometheus step count 340, recent 300, errors 1.5, fast 300 at 1795878581
+15:09:43 step=50 age=20 count=340 recent=300 errors=1.5 slow=0
+15:09:43 weights now 0 100 0
+15:09:43 action [closed-loop] promote candidate to 100 percent of traffic
+15:09:43 record: /tmp/itsmlab6-vpuogaty/run-2-rc.2/record/CHANGE.md
+15:09:43 outcome: promoted - all canary steps met SLO burn limits and minimum evidence (102 s)
