@@ -1,0 +1,17 @@
+# ai-generated: 100% - Codex selected a canary plan from the student Lab 3 SLO and course rules.
+lab6_deploy:
+  slo:
+    window: 30d
+    availability: {objective: 0.99}
+    latency: {objective: 0.99, threshold_seconds: 0.46}
+  gate:
+    availability: {max_burn_rate: 10}
+    latency: {max_burn_rate: 10}
+    min_requests: 150
+    interval: 5s
+  steps:
+    - {weight: 10, min_duration: 55s}
+    - {weight: 50, min_duration: 20s}
+  timeout: 170s
+  shadow: {tool: nginx, min_requests: 150}
+  flag: null
