@@ -1,0 +1,7 @@
+{"target":"DynamoDB_20120810.CreateTable","body":{"TableName":"lab7_ticket_audit","BillingMode":"PAY_PER_REQUEST","AttributeDefinitions":[{"AttributeName":"ticket_id","AttributeType":"S"},{"AttributeName":"step","AttributeType":"N"}],"KeySchema":[{"AttributeName":"ticket_id","KeyType":"HASH"},{"AttributeName":"step","KeyType":"RANGE"}]}}
+{"target":"DynamoDB_20120810.PutItem","body":{"TableName":"lab7_ticket_audit","Item":{"ticket_id":{"S":"LAB7-DEMO"},"step":{"N":"1"},"phase":{"S":"created"}},"ConditionExpression":"attribute_not_exists(ticket_id)"}}
+{"target":"DynamoDB_20120810.PutItem","body":{"TableName":"lab7_ticket_audit","Item":{"ticket_id":{"S":"LAB7-DEMO"},"step":{"N":"2"},"phase":{"S":"resolved"}},"ConditionExpression":"attribute_not_exists(ticket_id)"}}
+{"target":"DynamoDB_20120810.PutItem","body":{"TableName":"lab7_ticket_audit","Item":{"ticket_id":{"S":"LAB7-DEMO"},"step":{"N":"2"},"phase":{"S":"duplicate"}},"ConditionExpression":"attribute_not_exists(ticket_id)"}}
+{"target":"DynamoDB_20120810.GetItem","body":{"TableName":"lab7_ticket_audit","Key":{"ticket_id":{"S":"LAB7-DEMO"},"step":{"N":"2"}},"ConsistentRead":true}}
+{"target":"DynamoDB_20120810.Query","body":{"TableName":"lab7_ticket_audit","KeyConditionExpression":"ticket_id = :ticket","ExpressionAttributeValues":{":ticket":{"S":"LAB7-DEMO"}},"ConsistentRead":true}}
+{"target":"DynamoDB_20120810.DeleteTable","body":{"TableName":"lab7_ticket_audit"}}

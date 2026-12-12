@@ -1,8 +1,24 @@
-<!-- ai-generated: 46% - Course introduction retained; Codex documented Labs 3 and 4 and local verification. -->
+<!-- ai-generated: 50% - Course introduction retained. Codex documented Labs 3, 4 and 7 and local verification. -->
 # svcdesk - ITSM 2026/27 course repository
 
 This repository was created from the course template. It holds your `svcdesk` service for the whole semester:
 built in Lab 1, extended in the later labs. Keep it public, and keep personal data out of it.
+
+## Laboratory 7
+
+Use the course checker 0.8.8 or newer to download the practice slice and verify the lab.
+
+```sh
+docker pull ghcr.io/swasik/itsmlab:2026
+./itsmlab.sh slice 7
+./itsmlab.sh verify 7 --json data/lab7-report.json
+```
+
+For manual experiments, start the course's three-node ring with
+`docker compose -f ring/compose.yml up -d --wait`. If Docker already uses its subnet, set
+`RING_NET` to a free three-octet prefix before starting it. Stop the manual ring with
+`docker compose -f ring/compose.yml stop` before running the verifier, which starts its own ring.
+The [evidence](EVIDENCE.md) contains the queries and measured results, including the CAP and stress transcripts.
 
 ## Laboratory 3: run and verify locally
 

@@ -1,0 +1,7 @@
+{"TableDescription":{"TableName":"lab7_ticket_audit","BillingMode":"PAY_PER_REQUEST","AttributeDefinitions":[{"AttributeName":"ticket_id","AttributeType":"S"},{"AttributeName":"step","AttributeType":"N"}],"KeySchema":[{"AttributeName":"ticket_id","KeyType":"HASH"},{"AttributeName":"step","KeyType":"RANGE"}],"CreationDateTime":1797094858.663,"TableStatus":"ACTIVE","TableId":"9a49ab70-f64d-11f1-8511-44be92738dab"}}
+{}
+{}
+{"__type":"com.amazonaws.dynamodb.v20120810#ConditionalCheckFailedException","message":"The conditional request failed"}
+{"Item":{"ticket_id":{"S":"LAB7-DEMO"},"step":{"N":"2"},"phase":{"S":"resolved"}}}
+{"Count":2,"ScannedCount":2,"Items":[{"ticket_id":{"S":"LAB7-DEMO"},"step":{"N":"1"},"phase":{"S":"created"}},{"ticket_id":{"S":"LAB7-DEMO"},"step":{"N":"2"},"phase":{"S":"resolved"}}]}
+{"TableDescription":{"TableName":"lab7_ticket_audit","TableSizeBytes":0,"TableStatus":"DELETING","TableArn":"arn:scylla:alternator:alternator_lab7_ticket_audit:scylla:table/lab7_ticket_audit","TableId":"9a49ab70-f64d-11f1-8511-44be92738dab","BillingModeSummary":{"LastUpdateToPayPerRequestDateTime":1797094858.663,"BillingMode":"PAY_PER_REQUEST"},"ProvisionedThroughput":{"ReadCapacityUnits":0,"WriteCapacityUnits":0,"NumberOfDecreasesToday":0},"WarmThroughput":{"ReadUnitsPerSecond":0,"WriteUnitsPerSecond":0,"Status":"DELETING"}}}

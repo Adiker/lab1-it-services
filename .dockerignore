@@ -9,3 +9,6 @@ tmp
 .venv
 genai
 gap
+
+# Local Lab 7 datasets and ScyllaDB files
+/data/

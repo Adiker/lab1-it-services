@@ -1,5 +1,5 @@
 # itsmlab.yaml - read by the checker (itsmlab) and by the wrappers itsmlab.sh / itsmlab.ps1.
-lab: 6                                   # local practice; no submission receipt requested
+lab: 7                                   # local practice; no submission receipt requested
 login: adiker
 baselines: {lab3: student, lab4: student}               # retain the implemented Lab 3 baseline
 repository: "Adiker/lab1-it-services"    # own public GitHub repository
